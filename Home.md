@@ -1,7 +1,7 @@
 * [Описание](https://github.com/zatinu322/ImprovedStoryline/wiki/Описание)
 * [Список изменений](https://github.com/zatinu322/ImprovedStoryline/wiki/Список-изменений)
-* История изменений
 * Актуальные версии
+* История изменений
 * Установка
 * Аддоны
 * Неисправимые баги
