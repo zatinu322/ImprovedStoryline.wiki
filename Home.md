@@ -12,9 +12,9 @@
 ## Содержание
 
 * [Список изменений](https://github.com/zatinu322/ImprovedStoryline/wiki/Список-изменений)
-* Актуальные версии
-* История изменений
-* Установка
+* [Актуальные версии](https://github.com/zatinu322/ImprovedStoryline/wiki/Актуальные-версии)
+* [История изменений](https://github.com/zatinu322/ImprovedStoryline/wiki/История-изменений-(Changelog))
+* [Установка](https://github.com/zatinu322/ImprovedStoryline/wiki/Установка)
 * Аддоны
 * Неисправимые баги
 * Прохождение проблемных мест
