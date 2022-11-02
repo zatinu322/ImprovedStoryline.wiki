@@ -1,6 +1,7 @@
-![ISL_Logo](https://repository-images.githubusercontent.com/364315459/cf02f200-c30d-11eb-86cc-dd9360a6a2a4)
-
-## Описание
+<div align="center">
+  <h1 align="center">Improved Storyline</h1>
+  <img src="https://repository-images.githubusercontent.com/364315459/cf02f200-c30d-11eb-86cc-dd9360a6a2a4" alt="ISL_Logo">
+</div>
 
 **Improved Storyline** – сюжетная модификация к игре Ex Machina (Hard Truck Apocalypse), впервые выложенная в общий доступ 23 марта 2018 года.
 
