@@ -1,47 +1,53 @@
 <div align="center">
-  <h1 align="center">Improved Storyline</h1>
-  <img src="https://repository-images.githubusercontent.com/364315459/cf02f200-c30d-11eb-86cc-dd9360a6a2a4" alt="ISL_Logo">
+
+  <img src="https://repository-images.githubusercontent.com/364315459/cf02f200-c30d-11eb-86cc-dd9360a6a2a4" alt="ISL_Logo" width="600">
 </div>
 
-**Improved Storyline** – сюжетная модификация к игре Ex Machina (Hard Truck Apocalypse), впервые выложенная в общий доступ 23 марта 2018 года.
+***
 
-Главная цель модификации – переосмысление и разнообразие сюжета оригинальной игры. Сам доработанный сюжет, хоть и частично основывается на первоначальном сценарии игры, является по большей части вымыслом автора мода.
+<div align="center">
 
-В этой модификации вас ждут переработанные диалоги, более полно раскрывающие персонажей и саму вселенную игры, а также новые сюжетные повороты, более разнообразные концовки и другие качественные улучшения истории и игрового мира.
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center;">Содержание</th>
+      <th style="text-align: center;">Table of contents</th>
+    </tr>
+  </thead>
+  <tbody align="center">
+    <tr>
+      <td><a href="">Описание</a></td>
+      <td><a href="">Description</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Список изменений</a></td>
+      <td><a href="">Change list</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Аддоны</a></td>
+      <td><a href="">Addons</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Установка</a></td>
+      <td><a href="">Installation guide</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Прохождение</a></td>
+      <td><a href="">Walkthrough</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Концовки</a></td>
+      <td><a href="">Endings</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Контент</a></td>
+      <td><a href="">Content</a></td>
+    </tr>
+    <tr>
+      <td><a href="">Обратная связь</a></td>
+      <td><a href="">Feedback</a></td>
+    </tr>
+  </tbody>
+</table>
 
-## Содержание
-
-* [Список изменений](https://github.com/zatinu322/ImprovedStoryline/wiki/Список-изменений)
-* [Актуальные версии](https://github.com/zatinu322/ImprovedStoryline/wiki/Актуальные-версии)
-* [История изменений](https://github.com/zatinu322/ImprovedStoryline/wiki/История-изменений-(Changelog))
-* [Установка](https://github.com/zatinu322/ImprovedStoryline/wiki/Установка)
-* Аддоны
-* Неисправимые баги
-* Прохождение проблемных мест
-  + Артефакты для Оракула
-  + Лабиринт Мудрецов
-  + Чехлы для Мастера Доки
-  + Подводная пещера Мистера Шляпы
-* Концовки и их получение
-  + Основные концовки
-    - Плохая концовка
-    - Нормальная концовка
-    - Хорошая концовка
-    - Истинная концовка
-  + Тупиковые концовки
-  + Бонусная концовка
-* Путеводитель по контенту
-  + Край
-  + Риджин
-  + Фатерлянд
-  + Хель
-  + Роща Друидов
-  + Игнотт
-  + Либриум
-  + Аржан
-  + Лиденклауд
-  + Горы Мудрецов
-  + Вахат
-  + Зармек
-* Предыдущие версии модификации
-* Контакты автора
+</div>
