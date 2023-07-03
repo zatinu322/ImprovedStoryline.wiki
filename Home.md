@@ -20,7 +20,7 @@
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Description">Description</a></td>
     </tr>
     <tr>
-      <td><a href="">Список изменений</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Список-изменений">Список изменений</a></td>
       <td><a href="">Change list</a></td>
     </tr>
     <tr>
