@@ -24,7 +24,7 @@
       <td><a href="">Change list</a></td>
     </tr>
     <tr>
-      <td><a href="">Аддоны</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Аддоны">Аддоны</a></td>
       <td><a href="">Addons</a></td>
     </tr>
     <tr>
