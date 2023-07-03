@@ -16,8 +16,8 @@
   </thead>
   <tbody align="center">
     <tr>
-      <td><a href="">Описание</a></td>
-      <td><a href="">Description</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Описание">Описание</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Description">Description</a></td>
     </tr>
     <tr>
       <td><a href="">Список изменений</a></td>
