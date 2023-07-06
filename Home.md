@@ -36,7 +36,7 @@
       <td><a href="">Walkthrough</a></td>
     </tr>
     <tr>
-      <td><a href="">Концовки</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Концовки">Концовки</a></td>
       <td><a href="">Endings</a></td>
     </tr>
     <tr>
