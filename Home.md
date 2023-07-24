@@ -40,7 +40,7 @@
       <td><a href="">Endings</a></td>
     </tr>
     <tr>
-      <td><a href="">Контент</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Контент">Контент</a></td>
       <td><a href="">Content</a></td>
     </tr>
     <tr>
