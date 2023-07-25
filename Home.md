@@ -25,7 +25,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Аддоны">Аддоны</a></td>
-      <td><a href="">Addons</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Addons">Addons</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Установка">Установка</a></td>
