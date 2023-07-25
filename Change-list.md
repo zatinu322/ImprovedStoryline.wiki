@@ -50,7 +50,7 @@
 19. Added new horn for Ural.
 20. Increased HP of pillboxes.
 21. Increased the cost of Rainmetal.
-22. The number of turbo boost charges has been doubled.
+22. The number of Turbo accelerator's charges has been doubled.
 23. Added map traders to almost all the regions.
 24. Removed `Intro` button from main menu.
 25. The main menu music now does not stop playing after watching credits.
@@ -83,27 +83,27 @@
 <summary><strong>General</strong></summary>
 <br>
 
-1. Импортировано большинство изменений из [Community Patch и Community Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch).
-3. Улучшена внутренняя структура некоторых игровых файлов, убран неиспользуемый контент.
-4. Улучшены или полностью переработаны все игровые катсцены.
-5. Незначительные и множественные изменения положения объектов на карте.
-6. Переработаны прототипы динамических вражеских машин на всех картах.
-7. Исправлены все неподходящие задники при разговорах с NPC, добавлены новые.
-8. Переработаны прототипы машин-защитников для некоторых городов.
-9. Скорректировано количество здоровья у некоторых дотов.
-10. Исправлены/улучшены прототипы некоторых игровых противников.
-11. Исправлены/улучшены некоторые диалоги.
-12. Дальность реагирования на врагов для всех машин поднята до 300 метров.
-13. Переозвучен рассказчик во всех основных и тупиковых концовках.
-14. Переработана финальная часть игры.
-15. Обновлены условия для получения отличной концовки.
-16. Добавлена переработанная версия мелодии `IntenseDialogue01` в некоторые катсцены.
-17. Переработаны текстуры ландшафта в зимнем регионе.
-18. Переработан динамический спавн врагов в зимнем регионе.
-19. Исправлен цвет карт зимнего региона.
-20. Цвет отображения текущего количества денег игрока изменён на белый.
-21. Улучшена система центрирования финальных титров.
-22. Улучшена катсцена главного меню.
+1. Imported most of the changes from [Community Patch and Community Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch).
+3. Improved internal structure of some game files, removed unused content.
+4. All in-game cutscenes have been improved or completely reworked.
+5. Minor and multiple fixes of mapping issues.
+6. Reworked prototypes of dynamic enemies on all maps.
+7. Fixed all inappropriate backgrounds when talking to NPCs, added new ones.
+8. Redesigned defense vehicles' prototypes for some towns.
+9. Adjusted the amount of HP for some pillboxes.
+10. Fixed/improved prototypes of some enemies.
+11. Fixed/improved some dialogs.
+12. The range of reaction to enemies for all vehicles is raised to 300 meters.
+13. Re-voiced the narrator in all major and dead-end endings.
+14. The final part of the game has been redesigned.
+15. The conditions for getting a great ending have been updated.
+16. Added a reworked version of the `IntenseDialogue01` music to some of the cutscenes.
+17. Reworked the landscape textures in the winter region.
+18. Reworked dynamic enemy spawning in the winter region.
+19. Fixed the color of the winter region maps.
+20. The display color of the current amount of player's money has been changed to white.
+21. Improved final credits centering system.
+22. The main menu cutscene has been improved.
 
 </details>
 
@@ -111,12 +111,12 @@
 <summary><strong>Krai</strong></summary>
 <br>
 
-1. Динамические враги в начале игры теперь принадлежат к группировке Команды Феликса и позже меняют её на Бродяг и Кочевников в результате сюжетных действий игрока.
-23. Количество бочек с нефтью в продаже в Чеснокойле уменьшено с 4 до 1.
-23. В катсцену в уничтоженном Глухом добавлены диск и письмо, лежащие рядом с Петром.
-23. Дополнен и улучшен квест с защитой Южного. Добавлено визуальное отображение захвата Южного Бродягами, если игрок отказался помогать в его защите.
-24. Добавлен "эффект опьянения" при выполнении квеста с Петро, скорректирован путь следования союзных машин до базы бандитов.
-25. Исправлен некорректный путь жителя возле заправки у озера.
+1. Dynamic enemies at the beginning of the game now belong to the Felix's Gang faction and later change to Vagabonds and Nomads as a result of the player's actions.
+23. The number of oil barrels on sale in Chesnokoil (Kraycity) has been reduced from 4 to 1.
+23. Added father's disk and letter to the cutscene in the ruined Glukhoe.
+23. Completed and improved the quest with the defense of the Sowth. Added visual display of the capture of the Sowth by Vagabonds, if the player refused to help in its defense.
+24. Added "intoxication effect" when completing the quest with Petro, corrected the path of allied vehicles to the bandit base.
+25. Fixed incorrect path of the human near the gas station by the lake.
 
 </details>
 
@@ -124,15 +124,14 @@
 <summary><strong>Ridzin</strong></summary>
 <br>
 
-1. Караван Мидгарда теперь имеет прицеп.
-27. В первых квестах вора Сальваторе враги теперь будут принадлежать группировке Команда Феликса, если ранее по сюжету игрок решил отомстить Феликсу.
-28. Переработана структура квеста на открытие Мидгарда у вора Сальваторе.
-29. Скорректировано положение локации для резервной сдачи квестов в случае, если сюжетно Мидгард закрыт для игрока.
-30. В диалог с аптекарем Ноланом добавлен вариант, когда у игрока нет необходимой суммы денег.
-31. Исправлен ролик въезда в Порто.
-32. Отключены некорректно отображающиеся тени у некоторых моделей античных развалин.
-33. Добавлена иконка на карту для хижины Бена.
-34. Исправлен некорректный путь жителя в Локусе.
+1. Midgard caravan now has a trailer.
+27. In Salvatore's first quests, enemies will now belong to Felix's Gang faction, if earlier in the story the player decided to take revenge on Felix.
+28. The structure of the quest to open Midgard from the thief Salvatore has been reworked.
+29. Adjusted the position of the location for quest completion in case Midgard is closed to the player.
+30. Added an option in the dialog with the pharmacist Nolan when the player does not have the required amount of money.
+31. Fixed Porto entrance cutscene.
+32. Disabled incorrectly displayed shadows in some models of ancient ruins.
+34. Fixed incorrect human path in Locus.
 
 </details>
 
@@ -140,16 +139,16 @@
 <summary><strong>Vaterland</strong></summary>
 <br>
 
-1. Исправлен баг с мостом Бригады, который не взрывался сразу при пропуске катсцены.
-35. Добавлено визуальное отображение захвата Пешта Бригадой.
-36. Исправлен облик Нефтянника Криса.
-36. Дополнен и улучшен квест со штурмом Базы 51. Добавлено визуальное отображение захвата базы Торговцами Северного Пути.
-38. Добавлено автосохранение перед битвой с Оракулом. Запрещено сохранение в процессе битвы.
-39. На кладбище модов из Community Patch добавлена модель церкви из Ex Machina Arcade, добавлена пасхальная катсцена.
-40. Добавлен второй второстепенный квест у Старика Дода.
-41. Выборочно исправлены некорректные текстуры дорог.
-42. Добавлена иконка на карту для Центра Развлечений.
-43. Исправлен радиус области въезда в Асгард.
+1. Fixed a bug with the Brigade bridge not exploding immediately when skipping a cutscene.
+35. Added visual display of the capture of Pesht by the Brigade.
+36. Fixed the appearance of Oilman Chris.
+36. Added and improved the quest with the Base 51. Added visual representation of the capture of the base by the North Path Traders.
+38. Added autosave before the battle with Oracle. Saving during the battle is now forbidden.
+39. Added the church model from Ex Machina Arcade to the graveyard of mods from the Community Patch, and added an "easter egg" cutscene there.
+40. Added a second optional quest by Old Man Dod.
+41. Selectively fixed incorrect road textures.
+42. Added an icon to the map for the Entertainment Center.
+43. Corrected the radius of the Asgard entry location.
 
 </details>
 
@@ -157,16 +156,15 @@
 <summary><strong>Hel</strong></summary>
 <br>
 
-1. Скорректирован динамический спавн врагов в зависимости от сюжетных выборов игрока.
-45. Добавлено визуальное отображение захвата склада рыбаками/торговцами.
-46. Улучшен дизайн квеста с освобождением склада. Изменена катсцена с тюремным караваном ТСП.
-46. Добавлен караван из Минина при первом приезде на карту.
-47. Добавлено автосохранение перед битвой с боссом-краном. Запрещено сохранение в процессе битвы.
-48. При втором приезде теперь можно сразу поговорить с Гомером в Ольме.
-49. Изменено положение динамического дота, в который вечно врезался тюремный караван торговцев.
-50. При разговоре с Матвеем добавлена возможность отказаться показывать ему рецепт ананаги.
-51. Добавлена возможность не платить Фермеру Дику и при этом всё равно выполнить квест на поиск Филимона.
-52. Убрана возможность сбить ель на священном холме.
+1. Adjusted dynamic enemy spawn based on the player's story choices.
+45. Added visual display of Storage capture by fishermen/traders.
+46. Improved Storage quest design. Changed cutscene with NPT prison caravan.
+46. Added a caravan from Minin when first arriving on the map.
+47. Added autosave before a battle with Claw boss. Saving during the battle is now forbidden.
+48. On the second arrival, you can now talk to Homer in Olm without going to Saliniom.
+50. Added option to refuse to show the ananaga recipe when talking to Matvey.
+51. Added option to not to pay Farmer Dick and still complete the quest to find Filimon.
+52. Removed the possibility of knocking down a spruce tree on a Sacred hill.
 
 </details>
 
@@ -174,16 +172,16 @@
 <summary><strong>Librium</strong></summary>
 <br>
 
-1. Книга "Победа близка!" теперь выдаётся игроку сразу после победы над солдатом АР при первом въезде в Либриум.
-54. Добавлено визуальное отображение захвата городов противника фракцией-победителем
-55. Изменён первый квест у Антимилитаристов.
-56. Каравану СНГ добавлен прицеп, изменён путь его следования в кампании за СНГ.
-57. Исправлен баг с некорректным отображением здоровья у босса-крана.
-58. Добавлено автосохранение перед битвой с боссом-краном. Запрещено сохранение в процессе битвы.
-59. Добавлено автосохранение перед битвой с Ньери. Запрещено сохранение в процессе битвы.
-60. Исправлен баг с бессмертием источников питания у тарелки Ньери.
-61. Исправлено вражеское отношение Лисы к Антимиллитаристам.
-62. Отключены некорректно отображающиеся тени у некоторых моделей разрушенного Парижа.
+1. The "Crimson Dawn brochure" is now given to the player immediately after defeating soldier from Crimon Dawn when first entering Librium.
+54. Added visual display of capturing enemy cities by the winning faction.
+55. Changed the Antimilitarists first quest.
+56. Added a trailer to the CIT caravan, changed it's path in the CIT campaign.
+57. Fixed a bug with incorrect health display of the Loader boss.
+58. Added autosave before a battle with Loader boss. Saving during the battle is now forbidden.
+59. Added autosave before a battle with Njeri ship. Saving during the battle is now forbidden.
+60. Fixed a bug with immortality of Njeri's ship power sources.
+61. Fixed enemy tolerance between Lisa and Antimilitarists.
+62. Disabled incorrectly displayed shadows in some models in destroyed Paris.
 
 </details>
 
@@ -191,12 +189,12 @@
 <summary><strong>Argen</strong></summary>
 <br>
 
-1. Добавлено визуальное отображение захвата городов противника фракцией-победителем
-64. Марецции добавлены ворота.
-65. Исправлены ворота Монастыря.
-66. Исправлен логотип машины Еретика.
-67. Визуализировано разрушение заправки, где прятался друг Еретика.
-68. Добавлена локация возле Марецции для сдачи квеста Механика Жерса в случае, если сюжетно город для игрока закрыт.
+1. Added visual display of capturing enemy cities by the winning faction.
+64. Added gates to Marezzia.
+65. Fixed Monastery gates.
+66. Fixed Heretic vehicle's logo.
+67. Visualized the destruction of the gas station where Heretic's friend was hiding.
+68. Added a location near Marezzia for the Mechanic Zhers' quest in case the town is closed for the player.
 
 </details>
 
@@ -204,9 +202,9 @@
 <summary><strong>Druid Grove</strong></summary>
 <br>
 
-1. Скорректирован динамический спавн врагов в зависимости от сюжетных выборов игрока.
-70. В список случайного оружия для генерации в секретных ящиках добавлено Турбо-ускорение.
-71. Исправлен радиус области въезда в Хайдаут.
+1. Adjusted dynamic enemy spawn based on the player's story choices.
+70. Added Turbo accelerator to the list of random guns generating in secret chests.
+71. Corrected the radius of Hideout entry location.
 
 </details>
 
@@ -214,11 +212,11 @@
 <summary><strong>Ignott</strong></summary>
 <br>
 
-1. Исправлена скорость воды в лабиринте из труб на заводе.
-73. Исправлен баг, из-за которого крейсер Служителей Оракула иногда не удалялся после энкаунтера у третьей менгиры.
-74. Скорректировано положение третьего артефакта на заводе.
-74. Добавлена иконка на карту для комплекса Оракула.
-75. В список случайного оружия для генерации в секретных ящиках добавлено Турбо-ускорение.
+1. Fixed the water speed in the pipe maze in the factory.
+73. Fixed a bug that caused the Oracle's Disciples cruiser to sometimes not be removed after an encaunter at the third menhir.
+74. Adjusted the position of the third artifact in the factory.
+74. An icon for the Oracle complex has been added to the map.
+75. Added Turbo accelerator to the list of random guns generating in secret chests.
 
 </details>
 
@@ -226,11 +224,11 @@
 <summary><strong>Lidencloud</strong></summary>
 <br>
 
-1. Скорректирован динамический спавн врагов в зависимости от сюжетных выборов игрока.
-1. Добавлено визуальное отображение захвата городов противника фракцией-победителем.
-77. Убрана возможность уехать в Хель при активном сюжетном квесте на сопровождение Серафимы.
-78. Скорректировано вооружие грейдера Миколки.
-79. Исправлены катсцены въезда в Моску и Кейтберг.
+1. Adjusted dynamic enemy spawn based on the player's story choices.
+1. Added visual display of capturing enemy cities by the winning faction.
+77. Removed the possibility to go to Hel when the Serafima's escorting quest is active.
+78. Corrected Mikolka's Grader guns.
+79. Corrected Moska's and Katebergs' entrance cutscenes.
 
 </details>
 
@@ -238,10 +236,10 @@
 <summary><strong>Mountains of the Wise</strong></summary>
 <br>
 
-1. Добавлен второстепенный квест, заканчивающий второстепенную линию с ананагой.
-81. Исправлены катсцены въезда в Волож и Ринольск.
-82. Скорректировано положение динамического врага возле секретного переезда в Лиденклауд.
-83. Изменён рисунок на поле возле Воложа.
+1. Added optional quest ending secondary story line with ananaga.
+81. Corrected Volozh's and Rinolsk' entrance cutscenes.
+82. Adjusted the position of the dynamic enemy near the secret tunnel in Lidencloud.
+83. The sings on the field near Volozh has been changed.
 
 </details>
 
@@ -249,8 +247,8 @@
 <summary><strong>Labyrinth of the Wise</strong></summary>
 <br>
 
-1. Добавлено автосохранение в начале лабиринта. Запрещено сохранение в процессе прохождения лабиринта.
-85. Добавлены подсказки для первых трёх поворотов в лабиринте.
+1. Added autosave at the beginning of the labyrinth. Saving during the labyrinth passage is now forbidden.
+85. Added hints for the first three turns in the labyrinth.
 
 </details>
 
@@ -258,11 +256,11 @@
 <summary><strong>Vahat</strong></summary>
 <br>
 
-1. Добавлена тупиковая концовка при разрушении прицепа-цистерны в квесте с доставкой нефти в Кеф.
-87. Добавлено уникальное имя машине нефтегонщика.
-88. Исправлена скорость танка в квесте со слежкой.
-89. Добавлена иконка на карту для Бухары.
-90. Убрана возможность покинуть гоночный трек возле Казифа на гоночной машине. Исправлена область начала диалога с Шумахером.
+1. Added a dead-end ending when destroying the trailer or the car itself in the oil delivery quest.
+87. Added a unique name for the oil engineer vehicle.
+88. Fixed the tankman speed in surveillance quest.
+89. Added an icon to the map for Bukhara.
+90. Removed the ability to leave the race track near Kazif on a race car. Fixed the area where the dialog with Schumacher starts.
 
 </details>
 
@@ -270,8 +268,8 @@
 <summary><strong>Zarmek</strong></summary>
 <br>
 
-1. Скорректирован динамический спавн врагов.
-2. Изменена тупиковая концовка у упавшего корабля Ньери.
+1. Adjusted dynamic enemy spawning.
+2. Changed the dead-end ending at Njeri's fallen ship.
 
 </details>
 
