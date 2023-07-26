@@ -96,7 +96,7 @@
 12. The range of reaction to enemies for all vehicles is raised to 300 meters.
 13. Re-voiced the narrator in all major and dead-end endings.
 14. The final part of the game has been redesigned.
-15. The conditions for getting a great ending have been updated.
+15. The conditions for getting a good ending have been updated.
 16. Added a reworked version of the `IntenseDialogue01` music to some of the cutscenes.
 17. Reworked the landscape textures in the winter region.
 18. Reworked dynamic enemy spawning in the winter region.
