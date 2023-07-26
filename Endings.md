@@ -95,7 +95,7 @@ After unpacking the archive, stick to the following algorithm:
 
 After performing all the above actions, if you have done everything correctly, a cutscene will start and then you'll be passed to the bonus map.
 
-If you already have a save **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
+If you already have a save file **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
 
 </details>
 
