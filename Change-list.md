@@ -56,7 +56,7 @@
 25. The main menu music now does not stop playing after watching credits.
 26. Added a bar to the Glukhoe.
 27. Midgard now sells absolutely all cabs/cargoes and almost all guns.
-28. When the bridge in Faterland is blown up, the sound of an explosion is now heard.
+28. When the bridge in Vaterland is blown up, the sound of an explosion is now heard.
 29. Added chests with random weapons to Hel.
 30. Fixed ware drop from enemies in Hel and Druid Grove.
 31. Reduced the amount of items dropping out of robots in the quest with cleaning the Sanctuary.
