@@ -33,7 +33,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Прохождение">Прохождение</a></td>
-      <td><a href="">Walkthrough</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Walkthrough">Walkthrough</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Концовки">Концовки</a></td>
