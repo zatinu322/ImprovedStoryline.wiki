@@ -174,13 +174,13 @@
 
 1. The "Crimson Dawn brochure" is now given to the player immediately after defeating soldier from Crimon Dawn when first entering Librium.
 54. Added visual display of capturing enemy cities by the winning faction.
-55. Changed the Antimilitarists first quest.
+55. Changed the Anti-militarists first quest.
 56. Added a trailer to the CIT caravan, changed it's path in the CIT campaign.
 57. Fixed a bug with incorrect health display of the Loader boss.
 58. Added autosave before a battle with Loader boss. Saving during the battle is now forbidden.
 59. Added autosave before a battle with Njeri ship. Saving during the battle is now forbidden.
 60. Fixed a bug with immortality of Njeri's ship power sources.
-61. Fixed enemy tolerance between Lisa and Antimilitarists.
+61. Fixed enemy tolerance between Lisa and Anti-militarists.
 62. Disabled incorrectly displayed shadows in some models in destroyed Paris.
 
 </details>
