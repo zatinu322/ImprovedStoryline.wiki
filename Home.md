@@ -41,7 +41,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Контент">Контент</a></td>
-      <td><a href="">Content</a></td>
+      <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Content">Content</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Обратная-связь">Обратная связь</a></td>
