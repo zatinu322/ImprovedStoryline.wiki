@@ -1,0 +1,104 @@
+[<-- Back to the home page](https://github.com/zatinu322/ImprovedStoryline/wiki)
+
+***
+
+<div align="center">
+  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/5af7c532-0c09-452c-8d9c-80d0ab254a9a" alt="ISL_endings_en" width="600">
+
+</div>
+
+***
+
+<h2>Major endings</h2>
+
+<details>
+  <summary><h3>True ending</h3></summary>
+
+_All conditions_ must be met:
+
+1. Look at Ivan's car in Zarmek.
+2. In the final conversation with the Oracle in Vaterland, choose the `"Stay away"` option.
+
+</details>
+
+<details>
+  <summary><h3>Bad ending</h3></summary>
+
+_One of the conditions_ must be met:
+
+1. In dialog with Lisa in Vahat, agree to follow the tankmen.
+2. Allow at least one Bukharers' vehicle to be destroyed during their escort.
+
+</details>
+
+<details>
+  <summary><h3>Good ending</h3></summary>
+
+_All conditions_ must be met:
+
+1. Blow up the Brigade bridge in Vaterland.
+2. Rescue refugees from Uluk in Druid Grove.
+3. Take the side of the Anti-militarists in Librium.
+4. Take the side of the Fishermen in Hel.
+5. Take the side of the locals in Lidencloud.
+6. Let Tikhomir and Dobroslava go in Mountains of the Wise.
+7. Protect Sowth from Vagabonds in Krai.
+8. Leave the oil engineer alive in Vahat.
+9. Maintain a neutral relationship with Adventurers and Explorers.
+10. In conversation with Njeri, select the `"Attack alien invaders"` option.
+
+</details>
+
+<details>
+  <summary><h3>Normal ending</h3></summary>
+
+Activates automatically if any of the conditions for good ending are not met.
+
+</details>
+
+<h2>Dead-end endings</h2>
+
+<details>
+  <summary><h3>Information about dead-end endings</h3></summary>
+
+1. At the very beginning of the game in Glukhoe, talk to your father and refuse to go to Sowth.
+2. Kill the Minin's mayor while following him in Vaterland.
+3. Try to move from Vaterland to Hel before completing the quests with the Oil Derrick.
+4. Try to cross the swamp in Hel before completing the first quest to find Homer.
+5. Choose the CIT or Anti-Militarist side and allow the CIT caravan to be destroyed in Librium.
+6. Choose the CIT or Anti-Militarist side and take the CD refugees to Marezzia instead of Old Sybilla/Tuzz.
+7. Choose the Anti-Militarist side and allow the Heretic's vehicle to be destroyed in Argen.
+8. Choose the Fishermen side and allow the NPT's prison trailer to be destroyed in Hel.
+9. Choose the Lidencloud's locals side and allow the Serafima's to be destroyed.
+10. In Wahat, while delivering oil to Kef, allow the destruction of the given vehicle or it's trailer.
+11. Get too close to the fallen alien ship in Zarmek.
+
+</details>
+
+## Bonus ending
+
+<details>
+  <summary><h3>Installation guide</h3></summary>
+
+To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the folder with `Improved Storyline` installed. Be sure to agree to replace the files.
+
+</details>
+
+<details>
+  <summary><h3>How to activate</h3></summary>
+
+After unpacking the archive, stick to the following algorithm:
+
+1. Complete all four of Mr. Hat's quests (See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.).
+2. Complete the game with good ending.
+3. When talking to Grandma Paula in Locus, select the `"It's that strange feeling again..."` option.
+
+After performing all the above actions, if you have done everything correctly, a cutscene will start and then you'll be passed to the bonus map.
+
+If you already have a save **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
+
+</details>
+
+***
+
+[<-- Back to the home page](https://github.com/zatinu322/ImprovedStoryline/wiki)
