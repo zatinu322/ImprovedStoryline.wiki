@@ -376,97 +376,97 @@ Not finished, work in progress.
 <details>
   <summary><h2>Librium</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Эстет Кауфман, _Сель_
+* Aesthete Kaufman, _Sel_
 
-* Жулик Инкс, _Гельвеция_
+* Rogue Inks, _Helvetia_
 
-* Мистер Шляпа, _Подводная пещера_
+* Mr. Hat, _Underwater cave_
 
-  > Недоступен, если не выполнен предыдущий квест Мистера Шляпы в Хеле.
+  > Not available if the previous quest of Mr. Hat in Hel has not been completed.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Сторона в конфликте
+* Party to the conflict
 
-  - Антимилитаристы
+  - Anti-Militarists
 
-  - Союз Независимых городов
+  - Commonwealth of Independent Towns
 
-  - Алый Рассвет
+  - Crimson Dawn
 
-* Шкатулка Эстета Кауфмана
+* Aesthete Kaufman's masterpiece
 
-  - Отдать Эстету
+  - Give it to Aesthete
 
-    Вам заплатят 1000 монет.
+    You will be paid 1000 coins.
 
-  - Отдать ценителю старины
+  - Give it to Antique Connoisseur
 
-    Вам заплатят 1500 монет.
+    You will be paid 1500 coins.
 
-* Кувалда
+* Sledgehammer's fate
 
-  - Убить
+  - Kill him
 
-  - Ничего не делать
+  - Do nothing
 
 </details>
 
 <details>
   <summary><h2>Argen</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Мусорщик Сакс, _Марецция_
+* Scavenger Suxx, _Marezzia_
 
-* Механик Жерс, _Астрия_
+* Mechanic Zhers, _Astria_
 
-  > Недоступен, если не выполнен квест Мусорщика Сакса.
+  > Not available if the quest of Scavenger Suxx is not completed.
 
-* Деревенщина Серж, _Сараево_
+* Hillbilly Serge, _Saraevo_
 
-* Настоятельница, _Монастырь_
+* Abbess, _Monastery_
 
-  > Недоступен до выбора стороны в конфликте.
+  > Not available until a party to the conflict is chosen.
 
-  > Недоступен, если выбрана сторона Антимилитаристов.
+  > Not available if the Anti-Militarist side is chosen.
 
-* Мистер Шляпа, _Астрия/Тоскана/Зион_
+* Mr. Hat, _Astria/Toskana/Zion_
 
-  > Недоступен, если не выполнен предыдущий квест Мистера Шляпы в Хеле.
+  > Not available if the previous quest of Mr. Hat in Hel has not been completed.
 
-  > Местонахождение зависит от выбранной стороны в конфликте.
+  > The location depends on the chosen side in the conflict.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Повстанцы из Алого Рассвета
+* Rebels of the Crimson Dawn
 
-  - Расстрелять
+  - Execute them
 
-  - Пощадить
+  - Spare their lives
 
-    Игрок перейдёт на сторону СНГ.
+    You will move to the CIT side.
 
-* Секрет Мусорщика Сакса
+* Scavenger Suxx's secret
 
-  - Заплатить 20000 монет
+  - Pay him 20000 coins
 
-  - Не платить
+  - Do not pay him
 
 </details>
 
 <details>
   <summary><h2>Lidencloud</h2></summary>
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Сторона в конфликте
+* Party to the conflict
 
-  - Жители Лиденклауда
+  - Lidencloud locals
 
-  - Адепты Красного Факела
+  - Red Torch Adepts
 
 </details>
 
