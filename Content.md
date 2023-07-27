@@ -5,8 +5,6 @@
 <div align="center">
   <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/2baae845-90a5-4f7b-b868-a5e720df3741" alt="ISL_content_en" width="600">
 
-Not finished, work in progress.
-
 ***
 
 </div>
@@ -473,105 +471,109 @@ Not finished, work in progress.
 <details>
   <summary><h2>Mountains of the Wise</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Рабочий Братислав, _Ринольск_
+* Worker Bratislav, _Rinolsk_
 
   > Available only in Improved Storyline for Community Patch/Remaster.
 
-  > Доступен только до выполнения сюжетного задания на помощь трём поселениям.
+  > Available only until you complete the story mission to help the three settlements.
 
-* Фермер Иероним, _Волож_
+* Farmer Hieronymus, _Volozh_
 
-  > Доступен только после получения композита от Верховного Мудреца.
+  > Available only after receiving a composite from the Supreme Wise Man.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Тихомир и Доброслава
+* Tikhomir and Dobroslava
 
-  - Отпустить Тихомира и Доброславу
+  - Let Tikhomir and Dobroslava go
 
-    Позже мы сможете встретить Тихомира в Хеле (Кордан/Ольм).
+    Later we can meet Tikhomir in Hel (Cordan/Olme).
 
-  - Убить Тихомира и отвезти Доброславу домой
+  - Kill Tikhomir and take Dobroslava home.
 
-* Судьба Братислава
+* Bratislav's fate
 
-  - Предложить ему изготовить ананагу по вашим рецептам
+  - Invite him to make ananaga with your recipes
 
-    > Недоступно, если вы не показали свой рецепт Матвею в Хеле.
+    > Not available if you haven't shown your recipe to Matvey in Hel.
 
-  - Оставить всё, как есть
+  - Leave everything as it is
 
-  - Донести на Братислава Верховному Мудрецу
+  - Report him to the Supreme Wise Man
 
 </details>
 
 <details>
   <summary><h2>Vahat</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Шумахер, _гоночный трек возле Казифа_
+* Schumacher, _the racing track near Kazif_
 
-* Мистер Шляпа, _Кеф_
+* Mr. Hat, _Kef_
 
-  > Недоступен, если не выполнен предыдущий квест Мистера Шляпы в Аржане.
+  > Not available if the previous quest of Mr. Hat in Argen has not been completed.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Судьба перегонщика
+* Oil engineer's fate
 
-  - Оставить в живых
+  - Keep him alive
 
-    После сопровождения Бухарцев вам дополнительно придётся заехать к нему и отдать Ключ от морских врат.
+    After escorting the Buharers, you will additionally have to visit him and give him the key to the Sea Gate.
 
-    Чуть позже по сюжету Серго оценит этот поступок и выдаст нам дубликат этого ключа.
+    A little later Sergo will appreciate this act and give you a duplicate of this key.
 
-  - Довести до самоубийства
+  - Make him commit suicide
 
-* Танкисты
+* Tankmen
 
-  - Проследить
+  - Follow them
 
-    Активируется плохая концовка.
+    The bad ending activates.
 
-  - Оставить их в покое
+  - Leave them alone
 
-* Бухарцы
+* Buharers
 
-  - Успешно сопроводить до порта
+  - Successfully escort them to port
 
-  - Допустить уничтожение любой из двух машин Бухарцев
+  - Allow the destruction of either of the two Buharers' vehicles
 
-    Активируется плохая концовка.
+    The bad ending activates.
 
 </details>
 
 <details>
   <summary><h2>Zarmek</h2></summary>
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Машина Айвена Го
+* Aiven Go's car
 
-  - Посмотреть на машину
+  - Take a look at the car
 
-    Активируется доступ к истинной концовке.
+    Access to the true ending will be activated.
     
-    Также вы получите `Систему Sagitta 2.0` и `Броневые листы из неизвестного сверхпрочного сплава`.
+    You will also receive the `Sagitta 2.0 system` and `Armor plates of an unknown superalloy`.
 
-  - Проехать мимо
+  - Drive past it
 
-  <details><summary>Расположение машины Айвена Го на карте Зармека</summary>
+  <details><summary>Location of the Aiven's car</summary>
       
     <div align="center">
 
     <br>
 
-    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8a2ad024-da19-48c4-9cd5-d556b4acca25" alt="ISL_aiven_car" width="600">
+    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8a2ad024-da19-48c4-9cd5-d556b4acca25" alt="ISL_aiven_car_map" width="600">
 
-    _Расположение машины Айвена Го на карте Зармека_.
+    _Location of the Aiven's car on the Zarmek map._
+
+    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8b7353e8-15de-4367-8146-34210e46a71b" alt="ISL_aiven_car_ground" width="1280">
+
+    _Location of the Aiven's car on the ground._
 
     </div>
 
