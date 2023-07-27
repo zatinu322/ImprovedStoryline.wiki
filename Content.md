@@ -75,94 +75,102 @@ Not finished, work in progress.
 <details>
   <summary><h2>Ridzin</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Крестьянин Ши, _Яр_
+* Peasant Shi, _Yar_
 
-  > Доступен только после выполнения сюжетного квеста с посылкой Валерию.
+  > Available only after completing the story quest with the parcel to Valery.
 
-* Археолог Жонс, _Порто_
+* Archaeologist Jaunes, _Porto_
 
-  > Недоступен, если до этого был взят квест Бездельника Дэна.
+  > Not available if Slacker Den's quest has been taken before.
 
-* Бездельник Дэн, _Олимпийское_
+* Slacker Den, _Olympic_
 
-  > Недоступен, если до этого был взят квест Археолога Жонса.
+  > Not available if Archaeologist Jaunes' quest has been taken before.
 
-* Директор Ил, _Олимпийское_
+* Colosseum Director, _Olympic_
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Чифир у бабы Поли
+* Grandma Paula's strong tea
 
-  - Если выпьете - очнетёсь на заброшенной железнодорожной станции. Если при этом у вас включен Мистер Шляпа - начнётся диалог с ним.
+  - Drink strong tea
 
-  - Если не выпьете, но Мистер Шляпа включен - диалог с ним также можно начать, просто подъехав к железнодорожной станции возле Локуса.
+    You'll wake up in an abandoned train station. If you have _Mr. Hat_ turned on, a dialog with him will start.
 
-* Реакция на жителя Ёмоё
+  - Run away from her home
 
-  - Если ударите - Мидгард будет для вас закрыт вплоть до сюжетного квеста с поиском композита. Второстепенные квесты, связанные с городом, при этом провалены не будут и по-прежнему могут быть сданы.
+    Nothing will happen. However, if you have _Mr. Hat_ enabled, you can also start a dialog with him by simply driving up to the train station near Locus.
 
-    Если после этого вы не воспользуетесь сюжетным срезом и завершите цепочку квестов Вора Сальваторе до конца, то после этого в _Южном_ вы встретите спасённого вами караванщика, который ещё раз поблагодарит вас и поделится с вами деньгами.
+* Response to resident YoMoyo
 
-  - Если пожалуетесь Завхозу, то вы будете сопровождать караван из Мидгарда в Порто и обратно.
+  - Hit him
 
-    + При успешном сопровождении каравана вы сможете получить 15-ти процентную скидку у Мастера Доки позже по сюжету.
+    You will be kicked out of the town, and Midgard will be closed for you until the story quest to find the composite. Secondary quests related to the town will not be failed and could still be completed.
 
-    + Если вы допустите уничтожение каравана, то Мидгард будет для вас закрыт вплоть до сюжетного квеста с поиском композита.
+    If you don't use the alternate walkthrough path and complete all _Salvatore's_ quests, afterward you will meet the caravanner you rescued in Sowth, who will thank you again and share the money with you.
 
-* Партнёрство с Колизеем
+  - Complain to the supply manager
 
-  Если заплатить 10000 монет, то позже, во время квеста с поиском композита, Директор Ил отдаст вам 50000 монет.
+    You will have to escort a caravan from Midgard to Porto and back.
 
-### Сюжетный срез
+      + If you successfully escort the caravan, you can get a 15% discount from _Master Doka_ later.
 
-* Вы можете не выполнять сюжетные квесты в Риджине, а сразу после перехода на карту поехать к хижине Бена.
+      + If you allow the caravan to be destroyed, Midgard will be closed to you until the story quest to find the composite.
+
+* Partnership with the Colosseum
+
+  If you pay 10000 coins, later on during the quest to find the composite, Colosseum Director will give you 50000 coins.
+
+### Alternate walkthrough path
+
+* You can choose not to do the story missions in Ridzin, but go to Ben's hut right after passing to the map.
 
 </details>
 
 <details>
   <summary><h2>Vaterland</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Комбайнёр Миха, _Забытое_
+* Combiner Mikha, _Forgotten_
 
-* Зануда Максим, _Пешт_
+* Bore Maxim, _Pesht_
 
-  > Недоступен, если вы уже ответили на загадку в Центре Развлечений.
+  > Not available if you have already answered the riddle in the Entertainment Center.
 
-* Кочевник Блайд, _Асгард_
+* Nomad Blyde, _Asgard_
 
-* Старик Дод, _Минин_
+* Old Man Dod, _Minin_
 
-* Старик Дод, _Руины_
+* Old Man Dod, _Ruins_
 
-  > Доступен только в Improved Storyline для Community Patch/Remaster.
+  > Available only in Improved Storyline for Community Patch/Remaster.
 
-  > Активируется автоматически при втором приезде в Фатерлянд, если выполнен предыдущий квест Старика Дода в Минине.
+  > Activates automatically on the second arrival in Vaterland, if the previous quest of Old Man Dod in Minin is completed.
 
-* Погорелец, _Центр Развлечений_
+* Fire Victim, _Entertainment Center_
 
-* Караванщик Рид, _Минин_
+* Caravanner Reed, _Minin_
 
-  > Недоступен, если вы взорвали мост Бригады.
+  > Not available if you've blown up the Brigade's bridge.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Путь в Минин
+* Road to Minin
 
-  - Взорвать мост Бригады
+  - Blow up the Brigade's bridge
 
-    Позже по сюжету вам придётся штурмовать Базу 51 силой.
+    Later you'll have to storm Base 51 by force.
 
-  - Заплатить 10000 бандитам из Бригады
+  - Pay 10000 to the Brigade thugs
 
-    Бригада захватит Пешт. Возле города можно будет снова поговорить с бандитом. Позже по сюжету город можно будет отбить у Бригада в рамках второстепенного квеста, который предложит _Караванщик Рид_.
+    The Brigade will take over Pesht. You will be able to talk to the bandit again near the town. Later in the story, the city can be recaptured from the Brigade as a secondary quest offered by _Caravanner Reed_.
   
-  - Объехать реку через горы за Асгардом
+  - Bypass the river through the mountains beyond Asgard
 
-    <details><summary>Путь через горы на карте</summary>
+    <details><summary>The path through the mountains on the map</summary>
     
     <div align="center">
 
@@ -170,202 +178,198 @@ Not finished, work in progress.
 
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/4d2c94a5-50d0-4684-be5f-6c9412719782" alt="ISL_asgard_detour" width="600">
 
-    _Путь для сюжетного среза в Фатерлянде_.
+    _Path for the alternate walkthrough way in Vaterland_.
 
     </div>
 
     </details>
 
-* Слежка за бандитом с Нефтяной вышки
+* Surveillance on the Oil Derrick bandit
 
-  Если вы проследите за бандитом, то узнаете, что заказчиком нападения на нефтяную вышку был мэр Минина.
+  If you follow the bandit, you'll learn that the mayor of Minin was the one who ordered the attack on the oil derrick.
 
-* Слежка за мэром
+* Surveillance on the Minin's mayor
 
-  > Недоступно, если не проследили за бандитом с Нефтяной вышки.
+  > Unavailable if you haven't followed the Oil Derrick bandit.
 
-  Если вы проследите за мэром, то сможете уговорить Шарки и его бригаду вернуться к работе.
+  If you follow the mayor, you can talk Sharky and his team into going back to work.
 
-  Это повлияет на диалог с ним, который состоится позже в рамках квеста с поиском дороги в заснеженные земли.
+  This will affect the dialog with him later in the quest to find the road to the snowy lands.
 
-* Ключ от тоннеля
+* Key to the tunnel
 
-  - Купить у бармена
+  - Buy from the bartender
 
-  - Расстрелять выехавшую из тоннеля машину
+  - Shoot a car coming out of the tunnel
 
-  - Проследить за выехавшей из тоннеля машиной
+  - Follow the car that came out of the tunnel
 
-    При успешном завершении слежки вас будет ждать ещё одна встреча с этим персонажем, когда вы в следующий раз будете выезжать из тоннеля. При этом вас будет ждать следующий выбор:
+    If you successfully complete the surveillance, you will have another encounter with this character the next time you drive out of the tunnel. At that time, you will be given the following choice:
 
-    + Отдать деньги и оружие
+    + Give him all your money and guns
 
-      Вы лишитесь всего оружия и денег. Гаджеты останутся.
+      You'll lose all your weapons and money except gadgets.
     
-    + Дать отпор
+    + Fight with him
 
-      Вас ждёт сражение.
+* Connie and Blyde
 
-* Конни и Блайд
+  - Give them all your money and guns
 
-  - Отдать деньги и оружие
+    You'll lose all your weapons and money except gadgets.
 
-    Вы лишитесь всего оружия и денег. Гаджеты останутся.
+  - Fight with them
 
-  - Дать отпор
+* Final dialog with the Oracle
 
-    Вас ждёт сражение.
+  - Attack the Oracle
 
-* Финальный диалог с Оракулом
+    > Activated without player input if it is the only option.
 
-  - Атаковать Оракула
+    The battle with Oracle begins.
 
-    > Активируется без участия игрока, если является единственным вариантом.
+  - Stay away
 
-    Начинается бой с Оракулом.
+    > Not available if you didn't look at Ivan's car in Zarmek.
 
-  - Остаться в стороне
-
-    > Недоступно, если вы не посмотрели на машину Айвена в Зармеке.
-
-    Начинаются квесты истинной концовки.
+    The true ending quests begin.
 
 </details>
 
 <details>
   <summary><h2>Hel</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Жена Аллушка, _Перчь_
+* Wife Allushka, _Perch_
 
-* Неил, _Салиниом_
+* Neil, _Saliniom_
 
-* Мистер Шляпа, _Салиниом_
+* Mr. Hat, _Saliniom_
 
-  > Недоступен, если у вас не было диалога с Мистером Шляпой у заброшенной железнодорожной станции в Риджине.
+  > Not available if you didn't have a dialog with Mr. Hat at the abandoned train station in Ridzin.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Сторона в конфликте
+* Party to the conflict
 
-  - Принять сторону Рыбаков
+  - Take the side of the Fishermen
 
-    Вам придётся напасть на тюремный караван ТСП и отбить у них лидера Рыбаков.
+    You'll have to attack the NPT prison caravan and take the leader of the Fishermen away from them.
 
-    Если при этом у вас выполнен квест Неила из Салиниома, то позже по сюжету у вас произойдёт с ним ещё один диалог.
+    If you have completed the quest of Neil from Saliniom, you will have another dialog with him later in the story.
 
-  - Принять сторону торговцев
+  - Take the side of the North Path Traders
 
-    Вам придётся штурмовать склад с Рыбаками силой.
+    You'll have to storm the Fishermen's warehouse by force.
 
-* Матвей
+* Matvey
 
-  > Выбор недоступен, если не выполнен квест Пьяницы Петро в Крае.
+  > Choice is not available if the quest of Drunkard Petro in Krai was not completed.
 
-  - Показать рецепт ананаги
+  - Show him the ananaga recipe
 
-    Матвей отдаст вам описание техники выдержки ананаги.
+    Matvey will give you a description of the ananaga aging technique.
 
-  - Не показывать рецепт ананаги
+  - Do not show the ananaga recipe
 
-* Фермер Дик
+* Farmer Dick
 
-  - Заплатить сразу
+  - Pay him right away
 
-    Фермер сразу же расскажет, где искать Филимона.
+    The farmer will immediately tell you where to find Filimon.
 
-  - Отказаться платить
+  - Refuse to pay
 
-    При повторном обращении за помощью, цена вырастер с 700 до 1500 монет.
+    If you ask for help again, the price will grow from 700 to 1500 coins.
 
-    Кроме этого, появится возможность найти Филимона самому.
+    Besides that, there will be an opportunity to find Filimon yourself.
 
-* Филимон
+* Filimon
 
-  - Отвезти к жене
+  - Take him to his wife
 
-    Аллушка даст вам Табак и Книги.
+    Allushka will give you Tobacco and Books.
 
-  - Оставить в покое
+  - Leave him alone
 
-    Филимон даст вам 500 монет.
+    Filimon will give you 500 coins.
 
 </details>
 
 <details>
   <summary><h2>Druid Grove</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Астериск, _Сет_
+* Asterisk, _Set_
 
-  > Недоступен, если вы атаковали охранников возле Фиста и/или в Улуке согласились помочь выманить Верховного Друида.
+  > Not available if you attacked the guards near Fist and/or if you agreed to help lure out the High Druid in Uluk.
 
-* Фионий, _Сет_
+* Fionius, _Set_
 
-  > Недоступен, если вы не выполнили поручения Верховного Друида по очистке Святилища от монстров.
+  > Not available if you haven't completed the High Druid's quest to clear the Sanctuary of monsters.
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Нападение у Фиста
+* Assault at Fist's
 
-  - Решить конфликт мирно
+  - Resolve the conflict peacefully
 
-  - Атаковать охранников
+  - Attack the guards
 
-    Фракция Друидов станет к вам враждебной.
+    The Druid faction will become hostile to you.
 
-* Дорога к Оракулу
+* Road to the Oracle
 
-  - Помочь Друидам
+  - Help Druids
 
-  - Помочь Детям Железа
+  - Help Children of Iron
 
-  - Проехать в Игнотт напрямую
+  - Drive directly to Ignott
 
-    Вы можете не выполнять сюжетные квесты на поиск пути к Оракулу, а сразу напрямик поехать к выезду в Игнотт.
+    You can skip the story quest to find the way to the Oracle and go straight to the Ignott passage.
 
-* Жрец Улука
+* Priest of Uluk
 
-  - Принять книгу
+  - Accept the book
 
-  - Оскорбить жреца
+  - Insult a priest
     
-    Начнётся бой с ним.
+    The fight with him will begin.
 
 </details>
 
 <details>
   <summary><h2>Ignott</h2></summary>
 
-### Второстепенные квесты
+### Optional quests
 
-* Одинокий Друид, _Хижина Друида_
+* Lone Druid, _Druid's Hut_
 
-### Выборы и их последствия
+### Choices and consequences
 
-* Проезд к Оракулу
+* Access to the Oracle
 
-  > Если в момент появления этого выбора у вас уже испорчены отношения со Служителями Оракула, то мирные варианты проезда будут недоступны.
+  > If you already have a ruined relationship with the Oracle's Disciples at the time this choice appears, peaceful options will not be available.
 
-  - Привезти голову монстра
+  - Bring in the monster's head
 
-  - Пожертвовать оружием
+  - Sacrifice the weapons
 
-  - Атаковать Служителей Оракула
+  - Attack Oracle's Disciples
 
-* Конфликт у третьей менгиры
+* Conflict at the third menhir
 
-  > Выбор недоступен, если до этого вы атаковали Служителей Оракула.
+  > The choice is unavailable if you have attacked Oracle's Disciples before.
 
-  - Восхвалить мощь Оракула
+  - Praise the power of the Oracle
 
-    Служители Оракула примут вас в свои ряды и мирно поедут дальше.
+    The Oracle's Disciples will accept you into their ranks and ride away in peace.
 
-  - Ответить правду
+  - Answer the truth
 
-    Произойдёт эскалация конфликта. Группировка Служителей Оракула станет к вам враждебной без возможности помириться с ней.
+    The conflict will escalate. Oracle's Disciples clan will become hostile to you with no way to reconcile with them.
 
 </details>
 
@@ -472,6 +476,8 @@ Not finished, work in progress.
 ### Второстепенные квесты
 
 * Рабочий Братислав, _Ринольск_
+
+  > Available only in Improved Storyline for Community Patch/Remaster.
 
   > Доступен только до выполнения сюжетного задания на помощь трём поселениям.
 
