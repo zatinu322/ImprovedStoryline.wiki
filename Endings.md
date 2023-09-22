@@ -66,7 +66,7 @@ Activates automatically if any of the conditions for good ending are not met.
 3. Try to move from Vaterland to Hel before completing the quests with the Oil Derrick.
 4. Try to cross the swamp in Hel before completing the first quest to find Homer.
 5. Choose the CIT or Anti-Militarist side and allow the CIT caravan to be destroyed in Librium.
-6. Choose the CIT or Anti-Militarist side and take the CD refugees to Marezzia instead of Old Sybilla/Tuzz.
+6. Choose the CIT or Anti-Militarist side and take the CD refugees from gas station to Marezzia instead of Old Sybilla/Tuzz.
 7. Choose the Anti-Militarist side and allow the Heretic's vehicle to be destroyed in Argen.
 8. Choose the Fishermen side and allow the NPT's prison trailer to be destroyed in Hel.
 9. Choose the Lidencloud's locals side and allow the Serafima's to be destroyed.
