@@ -109,7 +109,7 @@ Pay attention to every road intersection. If there is a road that is **not conne
 
   <div align="center">
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/db54b2ed-c822-4e2a-862c-939f3b042d68" width="632" height="608" alt="lab_plan">
-    <p><em>The plan for the labyrinth by <a href="https://vk.com/cryformesky">Japaneze Samurai</a>.</em></p>
+    <p><em>Labyrinth plan by <a href="https://vk.com/cryformesky">Japaneze Samurai</a>.</em></p>
   </div>
   
 </details>
