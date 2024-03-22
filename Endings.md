@@ -11,8 +11,9 @@
 
 <h2>Major endings</h2>
 
+<h3>True ending</h3>
 <details>
-  <summary><h3>True ending</h3></summary>
+  <summary></summary>
 
 _All conditions_ must be met:
 
@@ -21,8 +22,9 @@ _All conditions_ must be met:
 
 </details>
 
+<h3>Bad ending</h3>
 <details>
-  <summary><h3>Bad ending</h3></summary>
+  <summary></summary>
 
 _One of the conditions_ must be met:
 
@@ -31,8 +33,9 @@ _One of the conditions_ must be met:
 
 </details>
 
+<h3>Good ending</h3>
 <details>
-  <summary><h3>Good ending</h3></summary>
+  <summary></summary>
 
 _All conditions_ must be met:
 
@@ -49,8 +52,9 @@ _All conditions_ must be met:
 
 </details>
 
+<h3>Normal ending</h3>
 <details>
-  <summary><h3>Normal ending</h3></summary>
+  <summary></summary>
 
 Activates automatically if any of the conditions for good ending are not met.
 
@@ -59,7 +63,7 @@ Activates automatically if any of the conditions for good ending are not met.
 <h2>Dead-end endings</h2>
 
 <details>
-  <summary><h3>Information about dead-end endings</h3></summary>
+  <summary></summary>
 
 1. At the very beginning of the game in Glukhoe, talk to your father and refuse to go to Sowth.
 2. Kill the Minin's mayor while following him in Vaterland.
@@ -78,15 +82,15 @@ Activates automatically if any of the conditions for good ending are not met.
 ## Bonus ending
 
 <details>
-  <summary><h3>Installation guide</h3></summary>
-
+  <summary>Installation guide</summary>
+<br/>
 To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the folder with `Improved Storyline` installed. Be sure to agree to replace the files.
 
 </details>
 
 <details>
-  <summary><h3>How to activate</h3></summary>
-
+  <summary>How to activate</summary>
+<br/>
 After unpacking the archive, stick to the following algorithm:
 
 1. Complete all four of Mr. Hat's quests (See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.).
