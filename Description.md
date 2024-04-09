@@ -14,11 +14,10 @@ The main purpose of the modification is to improve and diversify the plot of the
 
 In this modification you will find redesigned dialogs, more fully revealing the characters and the universe of the game, as well as new plot twists, more diverse endings and other qualitative improvements to the story and game world.
 
-The modification is distributed in three versions:
+The modification is distributed in two versions:
 
 1. For the original steam version of the game _(support discontinued)_
-2. For Community Patch
-3. For Community Remaster
+2. For [Community Patch/Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch)
 
 The author of the modification expresses his gratitude:
 
