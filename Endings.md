@@ -11,9 +11,8 @@
 
 <h2>Major endings</h2>
 
-<h3>True ending</h3>
 <details>
-  <summary></summary>
+  <summary><h3>True ending</h3></summary>
 
 _All conditions_ must be met:
 
@@ -22,9 +21,8 @@ _All conditions_ must be met:
 
 </details>
 
-<h3>Bad ending</h3>
 <details>
-  <summary></summary>
+  <summary><h3>Bad ending</h3></summary>
 
 _One of the conditions_ must be met:
 
@@ -33,9 +31,8 @@ _One of the conditions_ must be met:
 
 </details>
 
-<h3>Good ending</h3>
 <details>
-  <summary></summary>
+  <summary><h3>Good ending</h3></summary>
 
 _All conditions_ must be met:
 
@@ -52,18 +49,18 @@ _All conditions_ must be met:
 
 </details>
 
-<h3>Normal ending</h3>
 <details>
-  <summary></summary>
+  <summary><h3>Normal ending</h3></summary>
 
 Activates automatically if any of the conditions for good ending are not met.
 
 </details>
 
-<h2>Dead-end endings</h2>
+<h2>Deadlock endings</h2>
 
 <details>
-  <summary></summary>
+  <summary>Deadlock endings description</summary>
+<br>
 
 1. At the very beginning of the game in Glukhoe, talk to your father and refuse to go to Sowth.
 2. Kill the Minin's mayor while following him in Vaterland.
@@ -73,8 +70,8 @@ Activates automatically if any of the conditions for good ending are not met.
 6. Choose the CIT or Anti-Militarist side and take the CD refugees from gas station to Marezzia instead of Old Sybilla/Tuzz.
 7. Choose the Anti-Militarist side and allow the Heretic's vehicle to be destroyed in Argen.
 8. Choose the Fishermen side and allow the NPT's prison trailer to be destroyed in Hel.
-9. Choose the Lidencloud's locals side and allow the Serafima's to be destroyed.
-10. In Wahat, while delivering oil to Kef, allow the destruction of the given vehicle or it's trailer.
+9. Choose the Lidencloud's locals side and allow the Seraphima's to be destroyed.
+10. In Vahat, while delivering oil to Kef, allow the destruction of the given vehicle or it's trailer.
 11. Get too close to the fallen alien ship in Zarmek.
 
 </details>
@@ -83,7 +80,8 @@ Activates automatically if any of the conditions for good ending are not met.
 
 <details>
   <summary>Installation guide</summary>
-<br/>
+<br>
+
 To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the folder with `Improved Storyline` installed. Be sure to agree to replace the files.
 
 </details>
@@ -91,6 +89,7 @@ To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go 
 <details>
   <summary>How to activate</summary>
 <br/>
+
 After unpacking the archive, stick to the following algorithm:
 
 1. Complete all four of Mr. Hat's quests (See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.).
