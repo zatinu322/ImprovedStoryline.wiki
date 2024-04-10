@@ -8,13 +8,13 @@
 
 ***
 
-## On Community Patch/Remaster v1.14 and higher (recommended)
+## With DEM Community Mod Manager (recommended)
 
 <details>
 <summary><strong>Installation guide</strong></summary>
 <br>
 
-1. Install `Community Patch` or `Community Remaster with all optional content` according to the instructions on [this](https://github.com/DeusExMachinaTeam/EM-CommunityPatch) page.
+1. Install `Community Patch` or `Community Remaster with all optional content` according to the instructions on [this](https://github.com/DeusExMachinaTeam/EM-CommunityPatch/blob/main/README_EN.md) page.
 2. In `DEM Community Mod Manager` on the `Local mods` tab press `Add mod` and specify the archive you downloaded from [here](https://github.com/zatinu322/ImprovedStoryline#download_eng).
 3. After it appears in the list of mods, click `Extract`.
 4. After unpacking, click `Install` and follow the instructions of the mod manager.
@@ -29,7 +29,7 @@
 <summary><strong>Installation guide</strong></summary>
 <br>
 
-1. Download the latest release of Improved Storyline [from here](/README.md#download_eng).
+1. Download the latest Improved Storyline release for original game [from here](/README.md#download_eng).
 2. Open the folder with the installed game.
 3. Copy `data` folder from `Base_mod` in archive to your game folder.
 4. If necessary, similarly to step 3, install the [addons](https://github.com/zatinu322/ImprovedStoryline/wiki/Addons) you need from the `Addons` folder in archive.
@@ -37,11 +37,10 @@
     * `KrayCity` - modification that adds 5 new villages to Krai.
     * `Snowfall` - improved snowfall for winter locations.
 5. If you already know the password to the bonus ending, install it similarly to step 3 from `Bonus.zip`.
-6. Done. Have a nice game!
 
 </details>
 
-## On Community Patch/Remaster v1.13 and below (outdated)
+## On old versions of Community Patch/Remaster
 
 <details>
 <summary><strong>Installation guide</strong></summary>
@@ -51,7 +50,7 @@
   <ol type="1">
   <li>Download the latest ComPatch/ComRem v1.13 compatible release <a href="https://github.com/zatinu322/ImprovedStoryline/releases">from here</a>.</li>
   <li>Create <strong>mods</strong> folder in the game root directory, copy there <strong>ImprovedStoryline106</strong> from archive with all its contents.</li>
-  <li>Install <a href="https://github.com/DeusExMachinaTeam/EM-CommunityPatch/">Community Patch</a>. After completing the installation, you will be prompted to install the detected mods.</li>
+  <li>Install <strong>Community Patch</strong> or <strong>Community Remaster with all optional content</strong>. After completing the installation, you will be prompted to install the detected mods.</li>
   <li>Follow the installer instructions.</li>
   <li>After successful installation, if you already have the password for the bonus ending, manually copy the <strong>data</strong> folder from the <strong>Bonus.zip</strong> archive to the game folder.</li>
   <li>Done. Have a nice game!</li>
