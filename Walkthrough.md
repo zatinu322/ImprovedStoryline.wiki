@@ -64,7 +64,7 @@
 
 </details>
 
-<div align="center"> <h2>Labyrinth of the Wise</h2></div>
+<div align="center"> <h2>Sages Labyrinth</h2></div>
 
 <details>
   <summary><strong>Walkthrough tactics</strong></summary>
