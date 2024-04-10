@@ -84,6 +84,7 @@
 <br>
 
 1. Imported most of the changes from [Community Patch and Community Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch).
+2. Added English localization.
 3. Improved internal structure of some game files, removed unused content.
 4. All in-game cutscenes have been improved or completely reworked.
 5. Minor and multiple fixes of mapping issues.
