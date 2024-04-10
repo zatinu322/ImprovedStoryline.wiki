@@ -22,9 +22,9 @@
 
 * Old soldier, _Gugulino_
 
-* Drunkard Petro, _Troitskoe_
+* Drunkard Petro, _Troyitskoe_
 
-* Botanist Lukk, _a house in the mountains near the road to Vaterland_
+* Botanist Luke, _a house in the mountains near the road to Vaterland_
 
 * Captain Zhukov, _Sowth_
 
@@ -52,7 +52,7 @@
 
     You'll be able to get `Storm` or `Kord` for free from Writer Quentin.
 
-    Later, if you take the Crimson Dawn side in Argen, Felix will utter the phrase "I told you we'd meet again..." in the arena, and in the Mountains of the Wise, in Volozh, Guard Yelisey will take his place.
+    Later, if you take Crimson Dawn side in Argen, Felix will utter the phrase "I told you we'd meet again..." in the arena, and in Sage Mountains, in Volozh, Guard Yelisey will take his place.
 
   - Give up revenge
 
@@ -66,7 +66,7 @@
 
   - Keep it for yourself
 
-    If you take the Anti-Militarists side iin Librium, Odette will survive the battle of Rotorsk.
+    If you take the Anti-Militarists side in Librium, Odette will survive the battle of Egalite.
 
 </details>
 
@@ -75,7 +75,7 @@
 
 ### Optional quests
 
-* Peasant Shi, _Yar_
+* Peasant Shi, _Yarr_
 
   > Available only after completing the story quest with the parcel to Valery.
 
@@ -101,7 +101,7 @@
 
     Nothing will happen. However, if you have _Mr. Hat_ enabled, you can also start a dialog with him by simply driving up to the train station near Locus.
 
-* Response to resident YoMoyo
+* Response to citizen YoMoyo
 
   - Hit him
 
@@ -132,9 +132,9 @@
 
 ### Optional quests
 
-* Combiner Mikha, _Forgotten_
+* Combiner Mike, _Lost_
 
-* Bore Maxim, _Pesht_
+* Dreary Maxim, _Pesht_
 
   > Not available if you have already answered the riddle in the Entertainment Center.
 
@@ -182,13 +182,13 @@
 
     </details>
 
-* Surveillance on the Oil Derrick bandit
+* Following the Oil Derrick bandit
 
   If you follow the bandit, you'll learn that the mayor of Minin was the one who ordered the attack on the oil derrick.
 
-* Surveillance on the Minin's mayor
+* Following the Minin's mayor
 
-  > Unavailable if you haven't followed the Oil Derrick bandit.
+  > Not available if you haven't followed the Oil Derrick bandit.
 
   If you follow the mayor, you can talk Sharky and his team into going back to work.
 
@@ -198,11 +198,11 @@
 
   - Buy from the bartender
 
-  - Shoot a car coming out of the tunnel
+  - Shoot the vehicle coming out of the tunnel
 
-  - Follow the car that came out of the tunnel
+  - Follow the vehicle that came out of the tunnel
 
-    If you successfully complete the surveillance, you will have another encounter with this character the next time you drive out of the tunnel. At that time, you will be given the following choice:
+    If you successfully follow the vehicle, you will have another encounter with this character the next time you drive out of the tunnel. At that time, you will be given the following choice:
 
     + Give him all your money and guns
 
@@ -224,13 +224,13 @@
 
     > Activated without player input if it is the only option.
 
-    The battle with Oracle begins.
+    The battle with the Oracle begins.
 
   - Stay away
 
-    > Not available if you didn't look at Ivan's car in Zarmek.
+    > Not available if you didn't look at Ivan's vehicle in Zarmek.
 
-    The true ending quests begin.
+    The true ending quests will begin.
 
 </details>
 
@@ -551,9 +551,9 @@
 
 ### Choices and consequences
 
-* Aiven Go's car
+* Aiven Go's vehicle
 
-  - Take a look at the car
+  - Take a look at the vehicle
 
     Access to the true ending will be activated.
     
@@ -561,7 +561,7 @@
 
   - Drive past it
 
-  <details><summary>Location of the Aiven's car</summary>
+  <details><summary>Location of the Aiven's vehicle</summary>
       
     <div align="center">
 
@@ -569,11 +569,11 @@
 
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8a2ad024-da19-48c4-9cd5-d556b4acca25" alt="ISL_aiven_car_map" width="600">
 
-    _Location of the Aiven's car on the Zarmek map._
+    _Location of the Aiven's vehicle on the Zarmek map._
 
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8b7353e8-15de-4367-8146-34210e46a71b" alt="ISL_aiven_car_ground" width="1280">
 
-    _Location of the Aiven's car on the ground._
+    _Location of the Aiven's vehicle on the ground._
 
     </div>
 
