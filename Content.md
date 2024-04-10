@@ -241,7 +241,7 @@
 
 * Wife Allushka, _Perch_
 
-* Neil, _Saliniom_
+* Nail, _Saliniom_
 
 * Mr. Hat, _Saliniom_
 
@@ -249,13 +249,13 @@
 
 ### Choices and consequences
 
-* Party to the conflict
+* Side of the conflict
 
   - Take the side of the Fishermen
 
     You'll have to attack the NPT prison caravan and take the leader of the Fishermen away from them.
 
-    If you have completed the quest of Neil from Saliniom, you will have another dialog with him later in the story.
+    If you have completed the quest of Nail from Saliniom, you will have another dialog with him later in the story.
 
   - Take the side of the North Path Traders
 
@@ -275,15 +275,15 @@
 
   - Pay him right away
 
-    The farmer will immediately tell you where to find Filimon.
+    The farmer will immediately tell you where to find Philimon.
 
   - Refuse to pay
 
     If you ask for help again, the price will grow from 700 to 1500 coins.
 
-    Besides that, there will be an opportunity to find Filimon yourself.
+    Besides that, there will be an opportunity to find Philimon yourself.
 
-* Filimon
+* Philimon
 
   - Take him to his wife
 
@@ -291,7 +291,7 @@
 
   - Leave him alone
 
-    Filimon will give you 500 coins.
+    Philimon will give you 500 coins.
 
 </details>
 
@@ -300,11 +300,11 @@
 
 ### Optional quests
 
-* Asterisk, _Set_
+* Asterisk, _Seth_
 
   > Not available if you attacked the guards near Fist and/or if you agreed to help lure out the High Druid in Uluk.
 
-* Fionius, _Set_
+* Fionius, _Seth_
 
   > Not available if you haven't completed the High Druid's quest to clear the Sanctuary of monsters.
 
@@ -376,7 +376,7 @@
 
 ### Optional quests
 
-* Aesthete Kaufman, _Sel_
+* Aesthete Kaufman, _Seil_
 
 * Rogue Inks, _Helvetia_
 
@@ -417,21 +417,21 @@
 
 ### Optional quests
 
-* Scavenger Suxx, _Marezzia_
+* Dustman Suxx, _Marezzia_
 
 * Mechanic Zhers, _Astria_
 
-  > Not available if the quest of Scavenger Suxx is not completed.
+  > Not available if the quest of Dustman Suxx is not completed.
 
-* Hillbilly Serge, _Saraevo_
+* Bumpkin Serge, _Saraevo_
 
-* Abbess, _Monastery_
+* Prioress, _Monastery_
 
   > Not available until a party to the conflict is chosen.
 
   > Not available if the Anti-Militarist side is chosen.
 
-* Mr. Hat, _Astria/Toskana/Zion_
+* Mr. Hat, _Astria/Toskana/Zeon_
 
   > Not available if the previous quest of Mr. Hat in Hel has not been completed.
 
@@ -439,7 +439,7 @@
 
 ### Choices and consequences
 
-* Rebels of the Crimson Dawn
+* Rebels from Crimson Dawn
 
   - Execute them
 
@@ -447,7 +447,7 @@
 
     You will move to the CIT side.
 
-* Scavenger Suxx's secret
+* Dustman Suxx's secret
 
   - Pay him 20000 coins
 
@@ -460,7 +460,7 @@
 
 ### Choices and consequences
 
-* Party to the conflict
+* Side of the conflict
 
   - Lidencloud locals
 
@@ -469,7 +469,7 @@
 </details>
 
 <details>
-  <summary><h2>Mountains of the Wise</h2></summary>
+  <summary><h2>Sage Mountains</h2></summary>
 
 ### Optional quests
 
@@ -501,7 +501,7 @@
 
   - Leave everything as it is
 
-  - Report him to the Supreme Wise Man
+  - Report him to Supreme Sage
 
 </details>
 
@@ -522,7 +522,7 @@
 
   - Keep him alive
 
-    After escorting the Buharers, you will additionally have to visit him and give him the key to the Sea Gate.
+    After escorting the Bukharians, you will additionally have to visit him and give him the key to the Sea Gate.
 
     A little later Sergo will appreciate this act and give you a duplicate of this key.
 
@@ -536,11 +536,11 @@
 
   - Leave them alone
 
-* Buharers
+* Bukharians
 
   - Successfully escort them to port
 
-  - Allow the destruction of either of the two Buharers' vehicles
+  - Allow the destruction of either of the two Bukharians' vehicles
 
     The bad ending activates.
 
