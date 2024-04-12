@@ -18,7 +18,7 @@
 2. In `DEM Community Mod Manager` on the `Local mods` tab press `Add mod` and specify the archive you downloaded from [here](https://github.com/zatinu322/ImprovedStoryline#download_eng).
 3. After it appears in the list of mods, click `Extract`.
 4. After unpacking, click `Install` and follow the instructions of the mod manager.
-5. If you already have the password for the bonus ending, copy the `data` folder from the `Bonus_eng.zip` archive to the game folder.
+5. If you already have the password for the bonus ending, copy the `data` folder from the `options/Bonus_en.zip` archive to the game folder.
 6. Enjoy the game. If you have problems with installation, please contact the developer or the DeusExMachina community for help. Detailed instructions on how to do this are [here](https://github.com/zatinu322/ImprovedStoryline/wiki/Feedback).
 
 </details>
