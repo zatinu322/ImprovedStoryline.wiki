@@ -94,11 +94,11 @@ After unpacking the archive, stick to the following algorithm:
 
 1. Complete all four of Mr. Hat's quests (See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.).
 2. Complete the game with good ending.
-3. When talking to Grandma Paula in Locus, select the `"It's that strange feeling again..."` option.
+3. When Ben asks you to deliver package to Locus in good ending, while talking to Grandma Paula in Locus, select the line “It's that strange feeling again....”
 
 After performing all the above actions, if you have done everything correctly, a cutscene will start and then you'll be passed to the bonus map.
 
-If you already have a save file **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
+If you already have a save file with good ending **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
 
 </details>
 
