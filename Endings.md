@@ -82,7 +82,8 @@ Activates automatically if any of the conditions for good ending are not met.
   <summary>Installation guide</summary>
 <br>
 
-To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the folder with `Improved Storyline` installed. Be sure to agree to replace the files.
+To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the game folder where `Improved Storyline` is installed. Be sure to agree to replace the files.
+
 
 </details>
 
