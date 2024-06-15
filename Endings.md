@@ -103,6 +103,12 @@ If you already have a save file with good ending **_before_** conversation with 
 
 </details>
 
+## Video tutorial
+
+Video from [Воробей У](https://www.youtube.com/@EtaCarinaeA.) channel with a detailed demonstration of all existing endings (ISL v1.2).
+
+[https://www.youtube.com/watch?v=lb_vvCfL5CQ](https://www.youtube.com/watch?v=lb_vvCfL5CQ)
+
 ***
 
 [<-- Back to the home page](https://github.com/zatinu322/ImprovedStoryline/wiki)
