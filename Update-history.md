@@ -1,4 +1,12 @@
-# История версий
+[<-- Back to the home page](https://github.com/zatinu322/ImprovedStoryline/wiki)
+
+***
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/81aa3767-cbc9-4bbb-bda2-7f048f4bdca4" alt="ISL_content_en" width="600">
+</div>
+
+***
 
 <details>
   <summary><h2><code>v1.0.4</code></h2></summary>
@@ -80,3 +88,7 @@
   28. Added missing description of the road to Vahat in Zarmek.
   29. Lots of other small fixes and improvements.
 </details>
+
+***
+
+[<-- Back to the home page](https://github.com/zatinu322/ImprovedStoryline/wiki)
