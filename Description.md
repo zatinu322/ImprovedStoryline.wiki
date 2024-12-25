@@ -22,7 +22,7 @@ The modification is distributed in two versions:
 The author of the modification expresses his gratitude:
 
 * **Lynne** for modeling the locomotive
-* **Suslo Red**, *Traygen* for modeling Crimson Dawn medal
+* **Suslo Red**, **Traygen** for modeling Crimson Dawn medal
 * **Varisane**, **Traygen** for proofreading
 * **[OverLine](https://github.com/lineisover)** for providing winter lightmaps
 * **[To the entire DeusExMachina community](https://discord.gg/qKK2Efx)** for their help in development
