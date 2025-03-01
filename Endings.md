@@ -93,7 +93,7 @@ To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go 
 
 After unpacking the archive, stick to the following algorithm:
 
-1. Complete all Mr. Hat's quests (including secret one) (See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.).
+1. Complete all Mr. Hat's quests (including secret one). See ["Content"](https://github.com/zatinu322/ImprovedStoryline/wiki/Content) for more information.
 2. Complete the game with good ending.
 3. When Ben asks you to deliver package to Locus in good ending, while talking to Grandma Paula in Locus, select the line “It's that strange feeling again....”
 
