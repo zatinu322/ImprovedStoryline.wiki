@@ -4,6 +4,9 @@
 
 <div align="center">
   <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/58195786-4317-4276-ba54-1787551beb5d" alt="ISL_install" width="600">
+  <p>Attention! Saves from the original game are <strong>not compatible</strong> with the mod.</p>
+  <p>Saves from other versions of the mod are also <strong>not compatible!</strong></p>
+  <p>Be sure to start a new game after installation.</p>
 </div>
 
 ***
