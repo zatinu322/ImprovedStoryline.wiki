@@ -14,7 +14,7 @@
 <details>
   <summary><h3>True ending</h3></summary>
 
-_All conditions_ must be met:
+**All conditions** must be met:
 
 1. Look at Ivan's car in Zarmek.
 2. In the final conversation with the Oracle in Vaterland, choose the `"Stay away"` option.
@@ -24,7 +24,7 @@ _All conditions_ must be met:
 <details>
   <summary><h3>Bad ending</h3></summary>
 
-_One of the conditions_ must be met:
+**One of the conditions** must be met:
 
 1. In dialog with Lisa in Vahat, agree to follow the tankmen.
 2. Allow at least one Bukharers' vehicle to be destroyed during their escort.
@@ -34,10 +34,12 @@ _One of the conditions_ must be met:
 <details>
   <summary><h3>Good ending</h3></summary>
 
-_All conditions_ must be met:
+**All conditions** must be met:
 
 1. Blow up the Brigade bridge in Vaterland.
+    > Available only in Improved Storyline for Community Patch/Remaster.
 2. Rescue refugees from Uluk in Druid Grove.
+    > Available only in Improved Storyline for Community Patch/Remaster.
 3. Take the side of the Anti-militarists in Librium.
 4. Take the side of the Fishermen in Hel.
 5. Take the side of the locals in Lidencloud.
@@ -45,7 +47,12 @@ _All conditions_ must be met:
 7. Protect Sowth from Vagabonds in Krai.
 8. Leave the oil engineer alive in Vahat.
 9. Maintain a neutral relationship with Adventurers and Explorers.
-10. In conversation with Njeri, select the `"Attack alien invaders"` option.
+10. Side with the Oracle at the end of the game.
+    - In the conversation with Njeri, choose the option "Attack alien invaders".
+        > Available only in Improved Storyline for Community Patch/Remaster.
+    - In the final conversation with the Oracle, choose the option "Встать на сторону Оракула."
+        > Available only in Improved Storyline for vanilla game.
+
 
 </details>
 
@@ -72,6 +79,7 @@ Activates automatically if any of the conditions for good ending are not met.
 8. Choose the Fishermen side and allow the NPT's prison trailer to be destroyed in Hel.
 9. Choose the Lidencloud's locals side and allow the Seraphima's to be destroyed.
 10. In Vahat, while delivering oil to Kef, allow the destruction of the given vehicle or it's trailer.
+    > Available only in Improved Storyline for Community Patch/Remaster.
 11. Get too close to the fallen alien ship in Zarmek.
 
 </details>
@@ -84,6 +92,7 @@ Activates automatically if any of the conditions for good ending are not met.
 
 To get the password for the archive with the bonus ending (`Bonus_eng.zip`), go through the game for all major and dead-end endings. After obtaining the full password, unzip the archive into the game folder where `Improved Storyline` is installed. Be sure to agree to replace the files.
 
+> ⚠️ In Improved Storyline for vanilla game, the archive is named `bonus.zip`.
 
 </details>
 
@@ -99,15 +108,13 @@ After unpacking the archive, stick to the following algorithm:
 
 After performing all the above actions, if you have done everything correctly, a cutscene will start and then you'll be passed to the bonus map.
 
-If you already have a save file with good ending **_before_** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
+If you already have a save file with good ending **before** conversation with Grandma Paula in Locus, in which conditions 1 and 2 are met, then after unpacking the archive with the bonus ending, **you do not need to start a new game**.
 
 </details>
 
 ## Video tutorial
 
-Video from [Воробей У](https://www.youtube.com/@EtaCarinaeA.) channel with a detailed demonstration of all existing endings (ISL v1.2).
-
-[https://www.youtube.com/watch?v=lb_vvCfL5CQ](https://www.youtube.com/watch?v=lb_vvCfL5CQ)
+[Video from Воробей У channel](https://www.youtube.com/watch?v=lb_vvCfL5CQ) with a detailed demonstration of all existing endings (ISL v1.2).
 
 ***
 

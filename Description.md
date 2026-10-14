@@ -16,7 +16,7 @@ In this modification you will find redesigned dialogs, more fully revealing the 
 
 The modification is distributed in two versions:
 
-1. For the original steam version of the game _(support discontinued)_
+1. For the original steam version of the game _(development suspended)_
 2. For [Community Patch/Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch)
 
 The author of the modification expresses his gratitude:

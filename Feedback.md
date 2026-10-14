@@ -11,13 +11,9 @@
 
 ### You can report a bug or leave feedback in the following ways:
 
-* On [author's Discord server](https://discord.gg/sPrGBP9aFd)
+* On [author's Discord server](https://discord.gg/sPrGBP9aFd) in `#мои-проекты` channel in `ImprovedStoryline` theme.
 
-  In `#отзывы-и-багрепорты` channel of the `МОИ МОДЫ НА EX MACHINA` category.
-
-* On [DeusExMachina Community Discord-server ](https://discord.gg/qKK2Efx)
-
-  In `#english-zone` channel of the `РАЗНОЕ` category.
+* On [DeusExMachina Community Discord-server ](https://discord.gg/qKK2Efx) in `#english-zone` channel of the `РАЗНОЕ` category.
 
 * Using the [Issues](https://github.com/zatinu322/ImprovedStoryline/issues) section on GitHub. (bug reports only!)
 

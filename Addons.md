@@ -10,7 +10,7 @@
 
 ## Icons
 
-  > Not available in Community Remaster version.
+  > ❗ Not available in Community Remaster version.
 
   New radar icons from [Steel Dawn](https://www.playground.ru/ex_machina/file/ex_machina_steel_dawn_test_version-970825) modification.
 
@@ -39,7 +39,7 @@
 
 ## Snowfall
 
-  > Not recommended for users with low-spec PCs.
+  > ⚠️ Not recommended for users with low-spec PCs.
 
   Significant increase in the number of falling snow particles and their intensity in winter region.
 
