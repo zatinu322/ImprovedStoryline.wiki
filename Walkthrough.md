@@ -4,9 +4,20 @@
 
 <div align="center">
   <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/2b8159ab-a868-4e06-9504-e61b9f1e73e8" alt="ISL_walkthrough_en" width="600">
+
+❗ Page contains spoilers ❗
 </div>
 
 ***
+
+<div align="center"> <h2>Traversing the Vaterland River</h2></div>
+
+An [alternative way](./Content.md#TODO) to progress through the story in Vaterland.
+
+<details>
+  <summary><strong>Location on the map</strong></summary>
+  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/4d2c94a5-50d0-4684-be5f-6c9412719782" alt="ISL_asgard_detour" width="600">
+</details>
 
 <div align="center"> <h2>Artifacts for the Oracle</h2></div>
 
@@ -158,6 +169,18 @@ Pay attention to every road intersection. If there is a road that is **not conne
     <p><em>The entrance to Mr. Hat's cave.</em></p>
   </div>
   
+</details>
+
+<div align="center"> <h2>Aiven Go's vehicle</h2></div>
+
+<details>
+  <summary><strong>Location on the map</strong></summary>
+  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8a2ad024-da19-48c4-9cd5-d556b4acca25" alt="ISL_aiven_car_map" width="600">
+</details>
+
+<details>
+  <summary><strong>Location on the ground</strong></summary>
+  <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8b7353e8-15de-4367-8146-34210e46a71b" alt="ISL_aiven_car_ground" width="1280">
 </details>
 
 ***

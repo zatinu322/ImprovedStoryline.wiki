@@ -5,6 +5,8 @@
 <div align="center">
   <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/5af7c532-0c09-452c-8d9c-80d0ab254a9a" alt="ISL_endings_en" width="600">
 
+❗ Page contains spoilers ❗
+
 </div>
 
 ***
