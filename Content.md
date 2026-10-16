@@ -551,7 +551,7 @@
 
 ### Choices and consequences
 
-* Aiven Go's vehicle
+* Ivan Go's vehicle
 
   - Take a look at the vehicle
 
@@ -561,7 +561,7 @@
 
   - Drive past it
 
-  <details><summary>Location of the Aiven's vehicle</summary>
+  <details><summary>Location of the Ivan's vehicle</summary>
       
     <div align="center">
 
@@ -569,11 +569,11 @@
 
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8a2ad024-da19-48c4-9cd5-d556b4acca25" alt="ISL_aiven_car_map" width="600">
 
-    _Location of the Aiven's vehicle on the Zarmek map._
+    _Location of the Ivan's vehicle on the Zarmek map._
 
     <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/8b7353e8-15de-4367-8146-34210e46a71b" alt="ISL_aiven_car_ground" width="1280">
 
-    _Location of the Aiven's vehicle on the ground._
+    _Location of the Ivan's vehicle on the ground._
 
     </div>
 

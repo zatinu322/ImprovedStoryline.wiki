@@ -75,6 +75,28 @@ An [alternative way](./Content.md#TODO) to progress through the story in Vaterla
 
 </details>
 
+<div align="center"> <h2>Mr. Hat's underwater cave</h2></div>
+
+<details>
+  <summary><strong>Location on the map</strong></summary>
+
+  <div align="center">
+    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/890d5d6c-8645-4330-bd4f-b2a1c6b4f29e" alt="cave_1" width="700">
+    <p><em>Location of Mr. Hat's cave on the Librium map.</em></p>
+  </div>
+  
+</details>
+
+<details>
+  <summary><strong>Location on the ground</strong></summary>
+
+  <div align="center">
+    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/3987d361-9155-44c2-b6dc-bb93abb901a7" alt="cave_2">
+    <p><em>The entrance to Mr. Hat's cave.</em></p>
+  </div>
+  
+</details>
+
 <div align="center"> <h2>Sages Labyrinth</h2></div>
 
 <details>
@@ -149,29 +171,7 @@ Pay attention to every road intersection. If there is a road that is **not conne
   
 </details>
 
-<div align="center"> <h2>Mr. Hat's underwater cave</h2></div>
-
-<details>
-  <summary><strong>Location on the map</strong></summary>
-
-  <div align="center">
-    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/890d5d6c-8645-4330-bd4f-b2a1c6b4f29e" alt="cave_1" width="700">
-    <p><em>Location of Mr. Hat's cave on the Librium map.</em></p>
-  </div>
-  
-</details>
-
-<details>
-  <summary><strong>Location on the ground</strong></summary>
-
-  <div align="center">
-    <img src="https://github.com/zatinu322/ImprovedStoryline/assets/68562524/3987d361-9155-44c2-b6dc-bb93abb901a7" alt="cave_2">
-    <p><em>The entrance to Mr. Hat's cave.</em></p>
-  </div>
-  
-</details>
-
-<div align="center"> <h2>Aiven Go's vehicle</h2></div>
+<div align="center"> <h2>Ivan Go's vehicle</h2></div>
 
 <details>
   <summary><strong>Location on the map</strong></summary>

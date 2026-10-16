@@ -18,7 +18,7 @@
 
 **All conditions** must be met:
 
-1. Look at Ivan's car in Zarmek.
+1. Look at [Ivan's car](https://github.com/zatinu322/ImprovedStoryline/wiki/Walkthrough#ivan-gos-vehicle) in Zarmek.
 2. In the final conversation with the Oracle in Vaterland, choose the `"Stay away"` option.
 
 </details>
