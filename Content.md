@@ -92,6 +92,7 @@
       <td rowspan="2">Revenge on Felix</td>
       <td rowspan="2">A conversation with Bartender Dronn after Glukhoe destruction.</td>
       <td>You will be able to obtain a Storm or a Kord from Writer Quentin for free.<br><br>If you side with the Crimson Dawn in Argen, Felix will say the line "Now I'm ready for the fight..." in the arena.<br><br>In the Sage Mountains in Volozh, Guard Yelisey will appear in place of Felix.</td>
+      <td></td>
     </tr>
     <tr>
       <td>Forgo revenge</td>
@@ -479,7 +480,7 @@
     </tr>
     <tr>
       <td rowspan="2">Zarmek</td>
-      <td rowspan="2">[Ivan Go's vehicle](https://github.com/zatinu322/ImprovedStoryline/wiki/Walkthrough#ivan-gos-vehicle)</td>
+      <td rowspan="2"><a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Walkthrough#ivan-gos-vehicle">Ivan Go's vehicle</a></td>
       <td rowspan="2">First arrival at Zarmek.</td>
       <td>Take a look at the vehicle</td>
       <td>Access to the true ending will be activated.<br><br>You will also receive the "Sagitta 2.0 system" and "Armor plates of an unknown superalloy".</td>
@@ -493,32 +494,11 @@
 
 ## Alternate walkthrough path
 
-<table>
-  <thead>
-  <tr>
-    <th>Map</th>
-    <th>Path description</th>
-    <th>Consequences</th>
-  </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Ridzin</td>
-      <td>* You can choose not to do the story missions in Ridzin, but go to Ben's hut right after passing to the map.</td>
-      <td>—</td>
-    </tr>
-    <tr>
-      <td>Vaterland</td>
-      <td>You can choose not to get involved in the conflict between Traders’ Alliance and Brigade, and simply bypass the river by traveling through the mountains beyond Asgard.</td>
-      <td>The Brigade will take over Pesht.</td>
-    </tr>
-    <tr>
-      <td>Druid Grove</td>
-      <td>You can skip the story quest to find the way to the Oracle and go straight to the Ignott passage.</td>
-      <td>—</td>
-    </tr>
-  </tbody>
-</table>
+|Map|Path description|Consequences|
+|-----|--------------|-----------|
+|Ridzin|You can choose not to do the story missions in Ridzin, but go to Ben's hut right after passing to the map.|—|
+|Vaterland|You can choose not to get involved in the conflict between Traders’ Alliance and Brigade, and simply bypass the river by traveling <a href="https://github.com/zatinu322/ImprovedStoryline/wiki/Walkthrough#traversing-the-vaterland-river">through the mountains beyond Asgard</a>.|The Brigade will take over Pesht.|
+|Druid Grove|You can skip the story quest to find the way to the Oracle and go straight to the Ignott passage.|—|
 
 ***
 
